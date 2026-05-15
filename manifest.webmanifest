@@ -1,0 +1,18 @@
+{
+  "name": "Property Defect Inspection & Repair Tracker",
+  "short_name": "Defect Tracker",
+  "description": "Inspect property defects, submit reports, and track repairs from a mobile device.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#173832",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/brand/multiplex-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Property defect tracker">
+  <rect width="192" height="192" rx="34" fill="#173832"/>
+  <path d="M44 88 96 45l52 43v56a12 12 0 0 1-12 12H56a12 12 0 0 1-12-12V88Z" fill="#ffffff"/>
+  <path d="M78 155V112h36v43" fill="#f4f7f5"/>
+  <path d="M68 92h22v22H68zM102 92h22v22h-22z" fill="#c7a052"/>
+  <path d="M122 50v-14h18v29" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="138" cy="138" r="24" fill="#c7a052"/>
+  <path d="m128 138 7 7 15-17" fill="none" stroke="#17201f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
